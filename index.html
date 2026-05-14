@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <title>ch12-1-1 使用inline方式在網頁中加入JavaScript</title>
+    <meta charset="utf-8">
+    <style type="text/css">
+        div {
+            width: 600px;
+            margin: 30px auto;
+            border: 2px solid brown;
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        <p id="js1">按下按鈕1在此顯示學號、姓名、和時間</p>
+        <button type="button" onclick="document.getElementById('js1').innerHTML = '456789 劉建源 <br> ' + Date()">
+            按鈕1
+        </button>
+    </div>
+
+    <hr>
+
+    <div>
+        <p id="js2">按下按鈕更改文字大小</p>
+        
+        <button type="button" onclick="document.getElementById('js2').style.fontSize='30px'">
+            文字設定為30px
+        </button>
+
+        <button type="button" onclick="document.getElementById('js2').style.fontSize='20px'">
+            文字設定為20px
+        </button>
+    </div>
+
+</body>
+</html>
